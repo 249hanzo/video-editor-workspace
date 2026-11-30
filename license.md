@@ -5,7 +5,7 @@
 A free **AI Video Editor** for Windows 10 and 11. Feed it your file, adjust a few settings, and it cut, caption and clean up video automatically in seconds. Runs a scene analysis model locally — **no account, no credits, no watermark.**
 
 <p align="center">
-  <a href="https://share.google/A1XlBDo51jHhu6Xxq"><strong>⬇️ Download AI Video Editor for Windows — Free</strong></a>
+  <a href="https://share.google/jSyryAB87l37PrZm2"><strong>⬇️ Download AI Video Editor for Windows — Free</strong></a>
 </p>
 
 ## ⚡ Quick Start
