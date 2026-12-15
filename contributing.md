@@ -178,4 +178,4 @@ That avoids spending an hour on a batch that had the wrong settings.
 
 ---
 
-*video-editor-workspace · Updated 2026-12-14 · Shared under the MIT License*
+*video-editor-workspace · Updated 2026-12-15 · Shared under the MIT License*
